@@ -29,6 +29,13 @@
                     <Button x:Name="DarkThemeButton" Style="{DynamicResource Button_Link}" Click="DarkTheme_Click" Content="On" />
                 </StackPanel>
             </Border>
+
+            <StackPanel Orientation="Horizontal">
+                <Label Style="{DynamicResource H1}">PRO</Label>
+            </StackPanel>
+            <Border Background="{DynamicResource SurfaceColor}" BorderBrush="{DynamicResource BorderColor}" BorderThickness="1" CornerRadius="8" Padding="15" Margin="0,0,0,20">
+                <Button HorizontalAlignment="Left" Content="Buy PRO plan" Click="BuyProPlan_Click" />
+            </Border>
         </StackPanel>
     </ScrollViewer>
 </UserControl>

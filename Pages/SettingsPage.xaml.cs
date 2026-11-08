@@ -9,6 +9,7 @@ using System.Windows.Controls;
 using System.Windows.Data;
 using System.Windows.Documents;
 using System.Windows.Input;
+using System.Diagnostics;
 using Microsoft.Extensions.DependencyInjection;
 using PasswordManager.Components;
 using PasswordManager.Helper;
@@ -49,6 +50,15 @@ namespace PasswordManager.Pages
 
             UpdateSettings();
             _globalSettings.ApplyTheme(settingsModel.DarkTheme);
+        }
+
+        private void BuyProPlan_Click(object sender, RoutedEventArgs e)
+        {
+            Process.Start(new ProcessStartInfo
+            {
+                FileName = "https://google.com",
+                UseShellExecute = true
+            });
         }
 
         public void UpdateSettings()
