@@ -13,7 +13,7 @@
                 <svgc:SvgViewbox Source="/Assets/Images/logo.svg" Width="60" VerticalAlignment="Center" />
             </StackPanel>
             <StackPanel Orientation="Horizontal">
-                <Label Padding="0,5,0,5">(C)TwentXL 2026-</Label>
+                <Label Padding="0,5,0,5">(C)TwentXL 2027-</Label>
                 <Label x:Name="YearNow" Padding="0,5,0,5">YearNow</Label>
                 <Label>All rights reserved.</Label>
             </StackPanel>
